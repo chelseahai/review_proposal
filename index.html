@@ -1,0 +1,920 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentation</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400&display=swap" rel="stylesheet">
+</head>
+<body class="light-mode">
+    <header class="loop-nav">
+        <div class="loop-nav-inner">
+            <div class="ellipse-container">
+                <div class="ellipse-ring"></div>
+                <div class="ellipse-labels">
+                    <span class="ellipse-label" data-stage="Intro">Intro</span>
+                    <span class="ellipse-label" data-stage="The Body Input">The Body Input</span>
+                    <span class="ellipse-label" data-stage="The Context Input">The Context Input</span>
+                    <span class="ellipse-label" data-stage="The Garment Generation">The Garment Generation</span>
+                    <span class="ellipse-label" data-stage="The Fabrication">The Fabrication</span>
+                    <span class="ellipse-label" data-stage="Outro">Outro</span>
+                </div>
+            </div>
+        </div>
+        <button class="fullscreen-toggle" id="fullscreen-toggle" aria-label="Toggle fullscreen">
+            <svg class="fullscreen-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/>
+            </svg>
+            <svg class="fullscreen-exit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: none;">
+                <path d="M8 3v3a2 2 0 0 1-2 2H3m18 0h-3a2 2 0 0 1-2-2V3m0 18v-3a2 2 0 0 1 2-2h3M3 16h3a2 2 0 0 1 2 2v3"/>
+            </svg>
+        </button>
+    </header>
+
+    <!-- Section 1: Intro -->
+    <section id="intro" class="section intro-section theme-aurora">
+        <div class="hero-background" aria-hidden="true">
+            <div class="hero-gradient"></div>
+        </div>
+        <div class="intro-content stage-content">
+            <p class="intro-statement">"Every garment is a brand new start."</p>
+            <h1 class="intro-headline">A system that listens, computes,<br>and translates human context<br>into what we wear.</h1>
+            <p class="intro-subtext">Human Context + Computational System = Fabricated Garment + Adaptive Experience</p>
+        </div>
+    </section>
+
+    <!-- Section 2: Theme -->
+    <section id="theme" class="section theme-section">
+        <div class="theme-content">
+            <div class="theme-qa">
+                <p class="theme-q">Q: What is the context this project begins with?</p>
+                <p class="theme-a">A: Fashion, or ready-to-wear garments are built on many decisions, while people and environments are changing all the time. This system recognizes that difference, and tries to propose an alternative relationship.</p>
+                
+                <p class="theme-q">Q: How does the system involve the wearer?</p>
+                <p class="theme-a">A: The wearer's physical body and daily context become the beginning of the design logic, so each garment iteration reflects the life it was made for.</p>
+                
+                <p class="theme-q">Q: How is data used here?</p>
+                <p class="theme-a">A: Data acts as a design material, environmental, spatial, bodily, and emotional inputs collectively shape the garment form.</p>
+                
+                <p class="theme-q">Q: How does this system reinterpret garment function?</p>
+                <p class="theme-a">A: Function becomes responsive rather than assigned. The hope is to bring function, aesthetic, and fabrication of the garment as one process.</p>
+                
+                <p class="theme-q">Q: Why 3D printing?</p>
+                <p class="theme-a">A: It replaces the finality of cut fabric, allowing material to be formed, used, recycled, reclaimed, and reformed, without waste. Material circularity and on-demand fabrication can both contribute to a more sustainable industry.</p>
+                
+                <p class="theme-q">Q: What does this mean culturally?</p>
+                <p class="theme-a">A: It shifts fashion away from hierarchy to a shared authorship between experience, environment, and design.</p>
+                
+                <p class="theme-q">Q: And what does this system propose for the future of wear?</p>
+                <p class="theme-a">A: A circular, computational process where garments continually evolve alongside the people who live in them.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Guided Example -->
+    <section id="guided" class="section guided-section theme-spectrum">
+        <!-- Pipeline Map Image -->
+        <div class="pipeline-map-image-container">
+            <img src="PipelineMap.jpg" alt="Pipeline Map" class="pipeline-map-image">
+        </div>
+        
+        <!-- Tech Pipeline Map -->
+        <div class="tech-pipeline-map-container">
+            <div id="tech-pipeline-map-root"></div>
+        </div>
+        
+        <!-- Module A: Body Input -->
+        <div class="guided-module module-a" data-module="A">
+            <div class="module-layout module-split">
+                <div class="module-text module-text-left">
+                    <h3 class="module-title">THE BODY INPUT</h3>
+                    <p class="text-line line-1">The system offers two solutions, 3D scanning the body or simply put in your measurements.</p>
+                </div>
+                <div class="module-visual module-visual-right">
+                    <div class="body-visual-container">
+                        <div class="visual-state state-1 body-silhouette active">
+                            <img src="measureurself.gif" alt="Body Measurement">
+                            <img src="8measurements.gif" alt="Body Measurements">
+                        </div>
+                        <div class="visual-state state-2 body-wireframe">
+                        </div>
+                        <div class="visual-state state-3 body-measurements">
+                        </div>
+                    </div>
+                </div>
+                <div class="measurements-section">
+                    <h4 class="measurements-title">Measure Yourself For</h4>
+                    <div class="measurements-text">
+                        <p>Upper Bust <strong data-original="78">78</strong></p>
+                        <p>Bust <strong data-original="80">80</strong></p>
+                        <p>Under Bust <strong data-original="74">74</strong></p>
+                        <p>Waist <strong data-original="60">60</strong></p>
+                        <p>Upper Hip <strong data-original="78">78</strong></p>
+                        <p>Hip <strong data-original="90">90</strong></p>
+                        <p>B to W <strong data-original="13">13</strong></p>
+                        <p>W to H <strong data-original="20">20</strong></p>
+                    </div>
+                    <p class="text-line line-2">The data forms a live parametric model that updates in real time.</p>
+                    <div class="body-visual-container">
+                        <div class="visual-state state-1 active">
+                            <img src="bodygeometry.gif" alt="Body Geometry">
+                        </div>
+                    </div>
+                    <p class="text-line line-3">This step establishes the baseline geometry for garment generation.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Module B: The Context Input -->
+        <div class="guided-module module-b" data-module="B">
+            <div class="module-layout module-b-layout">
+                <h3 class="module-title" style="text-align: center;">THE CONTEXT INPUT</h3>
+                <div class="context-question-section">
+                    <p class="module-intro-text">Simply answer the question</p>
+                    <p class="final-text">"What are you doing for today?"</p>
+                </div>
+                <div class="context-video-series">
+                    <div class="context-video-block">
+                        <div class="context-video-container video-1">
+                            <video
+                                autoplay
+                                loop
+                                muted
+                                playsinline
+                                preload="auto"
+                            >
+                                <source src="Videos/Talking01_04.mp4" type="video/mp4" />
+                            </video>
+                        </div>
+                        <p class="module-intro-text secondary">The system reads your context, processes it, pulls the relevant data, and calculates what you need to wear for that day.</p>
+                        
+                        <!-- Text Analysis Image -->
+                        <div class="text-analysis-image-container">
+                            <img src="TextAnalysis.jpg" alt="Text Analysis" class="text-analysis-image">
+                        </div>
+                        
+                        <!-- Equations -->
+                        <div class="equations-container">
+                            <div class="equation-item">
+                                <p class="equation-label">Fit</p>
+                                <p class="equation-formula">Fit = 1 - [0.30 × temp_norm - 0.25 × activity_norm + 0.15 × (1 - comfort_pref_norm) + 0.20 × containment_norm + 0.10 × spatial_norm]</p>
+                            </div>
+                            <div class="equation-item">
+                                <p class="equation-label">Mesh</p>
+                                <p class="equation-formula">Mesh = 0.35 × temp_norm + 0.25 × (1 - activity_norm) + 0.20 × formality_norm + 0.20 × aesthetic_norm</p>
+                            </div>
+                            <div class="equation-item">
+                                <p class="equation-label">Thickness</p>
+                                <p class="equation-formula">Thickness = 0.50 × temp_norm + 0.25 × wind_norm + 0.25 × exposure_norm</p>
+                            </div>
+                            <div class="equation-item">
+                                <p class="equation-label">Airflow</p>
+                                <p class="equation-formula">Airflow = 1 - [0.35 × temp_norm + 0.25 × humidity_norm + 0.25 × activity_norm - 0.15 × outdoor_norm]</p>
+                            </div>
+                            <div class="equation-item">
+                                <p class="equation-label">Support</p>
+                                <p class="equation-formula">Support = 0.35 × demand_norm + 0.25 × stability_norm + 0.25 × formality_norm + 0.15 × wind_norm</p>
+                            </div>
+                        </div>
+                        
+                        <div class="context-data-sliders">
+                            <div class="slider-item">
+                                <label for="fit">Fit</label>
+                                <span class="slider-value">0.73</span>
+                            </div>
+                            <div class="slider-item">
+                                <label for="mesh">Mesh</label>
+                                <span class="slider-value">0.42</span>
+                            </div>
+                            <div class="slider-item">
+                                <label for="thickness">Thickness</label>
+                                <span class="slider-value">0.89</span>
+                            </div>
+                            <div class="slider-item">
+                                <label for="airflow">Airflow</label>
+                                <span class="slider-value">0.15</span>
+                            </div>
+                            <div class="slider-item">
+                                <label for="support">Support</label>
+                                <span class="slider-value">0.67</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="context-videos-row">
+                        <div class="context-video-block">
+                            <div class="context-video-container video-2">
+                                <video
+                                    autoplay
+                                    loop
+                                    muted
+                                    playsinline
+                                    preload="auto"
+                                >
+                                    <source src="Videos/Talking02_01.mp4" type="video/mp4" />
+                                </video>
+                            </div>
+                            <div class="context-data-sliders">
+                                <div class="slider-item">
+                                    <label for="fit-2">Fit</label>
+                                    <span class="slider-value">0.31</span>
+                                </div>
+                                <div class="slider-item">
+                                    <label for="mesh-2">Mesh</label>
+                                    <span class="slider-value">0.58</span>
+                                </div>
+                                <div class="slider-item">
+                                    <label for="thickness-2">Thickness</label>
+                                    <span class="slider-value">0.94</span>
+                                </div>
+                                <div class="slider-item">
+                                    <label for="airflow-2">Airflow</label>
+                                    <span class="slider-value">0.26</span>
+                                </div>
+                                <div class="slider-item">
+                                    <label for="support-2">Support</label>
+                                    <span class="slider-value">0.81</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="context-video-block">
+                            <div class="context-video-container video-3">
+                                <video
+                                    autoplay
+                                    loop
+                                    muted
+                                    playsinline
+                                    preload="auto"
+                                >
+                                    <source src="Videos/Talking03_03.mp4" type="video/mp4" />
+                                </video>
+                            </div>
+                            <div class="context-data-sliders">
+                                <div class="slider-item">
+                                    <label for="fit-3">Fit</label>
+                                    <span class="slider-value">0.52</span>
+                                </div>
+                                <div class="slider-item">
+                                    <label for="mesh-3">Mesh</label>
+                                    <span class="slider-value">0.19</span>
+                                </div>
+                                <div class="slider-item">
+                                    <label for="thickness-3">Thickness</label>
+                                    <span class="slider-value">0.76</span>
+                                </div>
+                                <div class="slider-item">
+                                    <label for="airflow-3">Airflow</label>
+                                    <span class="slider-value">0.38</span>
+                                </div>
+                                <div class="slider-item">
+                                    <label for="support-3">Support</label>
+                                    <span class="slider-value">0.64</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="context-video-block">
+                            <div class="context-video-container video-4">
+                                <video
+                                    autoplay
+                                    loop
+                                    muted
+                                    playsinline
+                                    preload="auto"
+                                >
+                                    <source src="Videos/Talking04.mp4" type="video/mp4" />
+                                </video>
+                            </div>
+                            <div class="context-data-sliders">
+                                <div class="slider-item">
+                                    <label for="fit-4">Fit</label>
+                                    <span class="slider-value">0.47</span>
+                                </div>
+                                <div class="slider-item">
+                                    <label for="mesh-4">Mesh</label>
+                                    <span class="slider-value">0.83</span>
+                                </div>
+                                <div class="slider-item">
+                                    <label for="thickness-4">Thickness</label>
+                                    <span class="slider-value">0.29</span>
+                                </div>
+                                <div class="slider-item">
+                                    <label for="airflow-4">Airflow</label>
+                                    <span class="slider-value">0.56</span>
+                                </div>
+                                <div class="slider-item">
+                                    <label for="support-4">Support</label>
+                                    <span class="slider-value">0.92</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Module C: Garment Engine -->
+        <div class="guided-module module-c" data-module="C">
+            <div class="module-layout module-split-horizontal">
+                <div class="module-visual module-visual-top">
+                    <div class="garment-mesh-container">
+                    </div>
+                </div>
+                <div class="module-text module-text-bottom">
+                    <!-- Garment Logic Video -->
+                    <div class="garment-logic-video-container">
+                        <div class="garment-logic-video-wrapper">
+                            <video
+                                autoplay
+                                loop
+                                muted
+                                playsinline
+                                preload="auto"
+                                class="garment-logic-video"
+                            >
+                                <source src="GarmentLogic.mov" type="video/quicktime">
+                                <source src="GarmentLogic.mov" type="video/mp4">
+                            </video>
+                        </div>
+                    </div>
+                    
+                    <h3 class="module-title" style="text-align: center;">THE GARMENT GENERATION</h3>
+                    
+                    <!-- Garment Generation Image -->
+                    <div class="garment-generation-image-container">
+                        <img src="GarmentGeneration01.jpg" alt="Garment Generation" class="garment-generation-image">
+                    </div>
+                    
+                    <!-- Garment Generations Video -->
+                    <div class="garment-generations-video-container">
+                        <div class="garment-generations-video-wrapper">
+                            <video
+                                autoplay
+                                loop
+                                muted
+                                playsinline
+                                preload="auto"
+                                controls
+                                class="garment-generations-video"
+                            >
+                                <source src="garment generations.mp4" type="video/mp4">
+                            </video>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Module D: Fabrication -->
+        <div class="guided-module module-d" data-module="D">
+            <div class="module-layout module-full-bleed">
+                <div class="module-visual-full module-visual-fabrication">
+                </div>
+                <div class="module-text module-text-overlay">
+                    <h3 class="module-title" style="text-align: center;">THE FABRICATION</h3>
+                    
+                    <p class="text-line line-1">The generated geometry compiles into print-ready code.</p>
+                    <p class="text-line line-2">Printed in flexible TPU, each layer follows the parametric form exactly.</p>
+                    <p class="text-line line-3">Localized fabrication compresses the lifecycle, no global shipping, no mass storage, no distance between maker and wearer.</p>
+                    <p class="text-line line-4">Shorter cycles, smaller footprint, stronger connection.</p>
+                    <div class="process-diagram">
+                        <div class="diagram-node node-1">Data</div>
+                        <div class="diagram-connector">→</div>
+                        <div class="diagram-node node-2">Geometry</div>
+                        <div class="diagram-connector">→</div>
+                        <div class="diagram-node node-3">Code</div>
+                        <div class="diagram-connector">→</div>
+                        <div class="diagram-node node-4">Print</div>
+                        <div class="diagram-connector">→</div>
+                        <div class="diagram-node node-5">Wear</div>
+                    </div>
+                    
+                    <!-- Fabrication Images -->
+                    <div class="fabrication-images-container">
+                        <div class="fabrication-image-container">
+                            <img src="fab01.jpg" alt="Fabrication 01" class="fabrication-image">
+                        </div>
+                        <div class="fabrication-image-container">
+                            <img src="fab02.jpg" alt="Fabrication 02" class="fabrication-image">
+                            <p class="fabrication-image-label">test prints</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Fabrication Video -->
+        <div class="body-input-video-container">
+            <div class="body-input-video-wrapper">
+                <video
+                    muted
+                    playsinline
+                    preload="auto"
+                    controls
+                    class="body-input-video"
+                >
+                    <source src="Sequence 02.mp4" type="video/mp4">
+                </video>
+            </div>
+        </div>
+
+        <!-- Summary Screen -->
+        <div class="guided-module module-summary" data-module="summary">
+            <div class="summary-content">
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Impact / Outcome -->
+    <section id="impact" class="section impact-section theme-horizon">
+        <!-- Header -->
+        <div class="impact-header">
+            <p class="impact-subtext">Each garment is generated from the context of life itself : weather, movement, emotion, intent, and more. It's not fashion reacting to trend, but form reacting to existence.</p>
+        </div>
+
+        <!-- Screen 1: Agency -->
+        <div class="impact-screen screen-1">
+            <div class="impact-layout">
+                <div class="impact-text-column">
+                    <p class="impact-body-text">Instead of searching for identity, the wearer creates it. Instead of fitting into a system, the system fits around them.</p>
+                    <p class="impact-supporting">The body becomes the designer. The garment becomes the record.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Picture Grid -->
+        <div class="picture-grid-section">
+            <div class="picture-grid">
+                <img src="Pictures/P02.jpg" alt="Picture 2">
+                <img src="Pictures/P29.jpg" alt="Picture 29">
+                <img src="Pictures/P01.jpg" alt="Picture 1">
+                <img src="Pictures/P10.jpg" alt="Picture 10">
+                <img src="Pictures/P09.jpg" alt="Picture 9">
+                <img src="Pictures/P13.jpg" alt="Picture 13">
+                <img src="Pictures/P04.jpg" alt="Picture 4">
+                <img src="Pictures/P15.jpg" alt="Picture 15">
+                <div class="image-wrapper"><img src="Pictures/P19.jpg" alt="Picture 19"></div>
+                <img src="Pictures/P21.jpg" alt="Picture 21">
+                <div class="image-wrapper"><img src="Pictures/P16.jpg" alt="Picture 16"></div>
+                <img src="Pictures/P06.jpg" alt="Picture 6">
+                <img src="Pictures/P23.jpg" alt="Picture 23">
+                <img src="Pictures/P22.jpg" alt="Picture 22">
+                <img src="Pictures/P11.jpg" alt="Picture 11">
+                <img src="Pictures/P20.jpg" alt="Picture 20">
+                <img src="Pictures/P26.jpg" alt="Picture 26">
+                <div class="image-wrapper"><img src="Pictures/P05.jpg" alt="Picture 5"></div>
+                <img src="Pictures/P17.jpg" alt="Picture 17">
+                <img src="Pictures/P03.jpg" alt="Picture 3">
+                <img src="Pictures/P08.jpg" alt="Picture 8">
+                <div class="image-wrapper"><img src="Pictures/P07.jpg" alt="Picture 7"></div>
+                <img src="Pictures/P14.jpg" alt="Picture 14">
+                <img src="Pictures/P28.jpg" alt="Picture 28">
+                <img src="Pictures/P18.jpg" alt="Picture 18">
+                <img src="Pictures/P12.jpg" alt="Picture 12">
+                <div class="image-wrapper"><img src="Pictures/P24.JPG" alt="Picture 24"></div>
+                <img src="Pictures/P25.jpg" alt="Picture 25">
+                <img src="Pictures/P27.jpg" alt="Picture 27">
+                <img src="Pictures/P30.jpg" alt="Picture 30">
+            </div>
+        </div>
+
+        <!-- Closing Line -->
+        <div class="impact-closing-line">
+            <p class="final-text">It doesn't tell someone else's story.<br>It listens to yours.</p>
+        </div>
+    </section>
+
+    <!-- React and Babel for Tech Pipeline Map -->
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    
+    <!-- Tech Pipeline Map Component -->
+    <script type="text/babel">
+        const TechPipelineMap = () => {
+            // Pipeline stages - organized by flow (Top: Material, Middle: Garment Design, Bottom: Context, Loop: Material)
+            const stages = [
+                // Top Flow: Material and Printing Specifications
+                {
+                    id: 'test-sample-geometry',
+                    label: 'Test Sample Geometry\nLogic Definition',
+                    x: 50,
+                    y: 30,
+                    color: '#111111',
+                    width: 140,
+                    height: 60
+                },
+                {
+                    id: 'sample-fabrication',
+                    label: 'Sample Fabrication\nPhysical Samples',
+                    x: 220,
+                    y: 30,
+                    color: '#111111',
+                    width: 140,
+                    height: 60
+                },
+                {
+                    id: 'material-physical-tests',
+                    label: 'Material Physical Tests\nLab Data',
+                    x: 390,
+                    y: 30,
+                    color: '#111111',
+                    width: 140,
+                    height: 60
+                },
+                {
+                    id: 'printing-specs',
+                    label: 'Printing Specs\nConfig JSON',
+                    x: 560,
+                    y: 30,
+                    color: '#111111',
+                    width: 140,
+                    height: 60
+                },
+                
+                // Middle Flow: Garment Design and Fabrication
+                {
+                    id: 'body-measurements',
+                    label: 'Body Measurements\nInteger',
+                    x: 50,
+                    y: 130,
+                    color: '#111111',
+                    width: 140,
+                    height: 60
+                },
+                {
+                    id: 'parametric-modeling-engine',
+                    label: 'Parametric Modeling Engine\nLogic Definition',
+                    x: 220,
+                    y: 130,
+                    color: '#111111',
+                    width: 140,
+                    height: 60
+                },
+                {
+                    id: 'base-body-geometry',
+                    label: 'Base Body Geometry\n3D Mesh',
+                    x: 390,
+                    y: 130,
+                    color: '#111111',
+                    width: 140,
+                    height: 60
+                },
+                {
+                    id: 'garment-generative-engine',
+                    label: 'Garment Generative Engine\nLogic Definition',
+                    x: 560,
+                    y: 130,
+                    color: '#111111',
+                    width: 140,
+                    height: 60
+                },
+                {
+                    id: 'garment-iteration',
+                    label: 'Garment Iteration\n3D Mesh (Design)',
+                    x: 730,
+                    y: 130,
+                    color: '#111111',
+                    width: 140,
+                    height: 60
+                },
+                {
+                    id: 'gcode-slicing-engine',
+                    label: 'G-Code Slicing Engine\nLogic Definition',
+                    x: 900,
+                    y: 130,
+                    color: '#111111',
+                    width: 140,
+                    height: 60
+                },
+                {
+                    id: 'fabrication-file',
+                    label: 'Fabrication File\nG-Code (.gcode)',
+                    x: 1070,
+                    y: 130,
+                    color: '#111111',
+                    width: 140,
+                    height: 60
+                },
+                {
+                    id: '3d-fabrication',
+                    label: '3D Fabrication\nHardware Process',
+                    x: 1240,
+                    y: 130,
+                    color: '#111111',
+                    width: 140,
+                    height: 60
+                },
+                {
+                    id: 'physical-garment',
+                    label: 'Physical Garment\nPhysical Object',
+                    x: 1410,
+                    y: 130,
+                    color: '#111111',
+                    width: 140,
+                    height: 60
+                },
+                
+                // Bottom Flow: Contextual and Thermal Inputs
+                {
+                    id: 'voice-input',
+                    label: 'Voice Input\nBinary',
+                    x: 50,
+                    y: 230,
+                    color: '#111111',
+                    width: 140,
+                    height: 60
+                },
+                {
+                    id: 'answer-text',
+                    label: 'Answer Text\nString',
+                    x: 220,
+                    y: 230,
+                    color: '#111111',
+                    width: 140,
+                    height: 60
+                },
+                {
+                    id: 'function-rule',
+                    label: 'Function Rule',
+                    x: 390,
+                    y: 230,
+                    color: '#111111',
+                    width: 140,
+                    height: 60
+                },
+                {
+                    id: 'thermal-input-specs',
+                    label: 'Thermal Input Specs\nJSON',
+                    x: 560,
+                    y: 230,
+                    color: '#111111',
+                    width: 140,
+                    height: 60
+                },
+                {
+                    id: 'llm-processing',
+                    label: 'LLM Processing\nCategorized JSON',
+                    x: 730,
+                    y: 230,
+                    color: '#111111',
+                    width: 140,
+                    height: 60
+                },
+                {
+                    id: 'external-data-pull',
+                    label: 'External Data Pull\nAsset Bundle',
+                    x: 900,
+                    y: 230,
+                    color: '#111111',
+                    width: 140,
+                    height: 60
+                },
+                {
+                    id: 'baseline-thermal-inputs',
+                    label: 'Baseline Thermal Inputs\nFloat Array',
+                    x: 1070,
+                    y: 230,
+                    color: '#111111',
+                    width: 140,
+                    height: 60
+                },
+                
+                // Material Loop
+                {
+                    id: 'purchased-filament',
+                    label: 'Purchased Filament\nSpool (Virgin)',
+                    x: 1240,
+                    y: 320,
+                    color: '#111111',
+                    width: 140,
+                    height: 60
+                },
+                {
+                    id: 'filament-material',
+                    label: 'Filament Material\nSpool (PLA/TPU)',
+                    x: 1410,
+                    y: 320,
+                    color: '#111111',
+                    width: 140,
+                    height: 60
+                },
+                {
+                    id: 'recycled-material',
+                    label: 'Recycled Material\nRaw Shreds',
+                    x: 1580,
+                    y: 320,
+                    color: '#111111',
+                    width: 140,
+                    height: 60
+                }
+            ];
+
+            // Pipeline connections
+            const connections = [
+                // Top Flow connections
+                { from: 'test-sample-geometry', to: 'sample-fabrication' },
+                { from: 'sample-fabrication', to: 'material-physical-tests' },
+                { from: 'material-physical-tests', to: 'printing-specs' },
+                { from: 'printing-specs', to: 'garment-generative-engine' },
+                
+                // Middle Flow connections
+                { from: 'body-measurements', to: 'parametric-modeling-engine' },
+                { from: 'parametric-modeling-engine', to: 'base-body-geometry' },
+                { from: 'base-body-geometry', to: 'garment-generative-engine' },
+                { from: 'garment-generative-engine', to: 'garment-iteration' },
+                { from: 'garment-iteration', to: 'gcode-slicing-engine' },
+                { from: 'gcode-slicing-engine', to: 'fabrication-file' },
+                { from: 'fabrication-file', to: '3d-fabrication' },
+                { from: '3d-fabrication', to: 'physical-garment' },
+                { from: '3d-fabrication', to: 'purchased-filament' },
+                
+                // Bottom Flow connections
+                { from: 'voice-input', to: 'answer-text' },
+                { from: 'answer-text', to: 'function-rule' },
+                { from: 'answer-text', to: 'llm-processing' },
+                { from: 'function-rule', to: 'thermal-input-specs' },
+                { from: 'thermal-input-specs', to: 'llm-processing' },
+                { from: 'llm-processing', to: 'external-data-pull' },
+                { from: 'external-data-pull', to: 'baseline-thermal-inputs' },
+                { from: 'baseline-thermal-inputs', to: 'garment-generative-engine' },
+                
+                // Material Loop connections
+                { from: 'purchased-filament', to: 'filament-material' },
+                { from: 'filament-material', to: 'recycled-material' },
+                { from: 'recycled-material', to: 'filament-material' },
+                { from: 'physical-garment', to: 'recycled-material', dashed: true }
+            ];
+
+            // Calculate connection path
+            const getConnectionPath = (fromId, toId) => {
+                const fromStage = stages.find(s => s.id === fromId);
+                const toStage = stages.find(s => s.id === toId);
+                
+                if (!fromStage || !toStage) return '';
+                
+                // Determine connection points based on relative positions
+                let x1, y1, x2, y2;
+                const deltaX = toStage.x - fromStage.x;
+                const deltaY = toStage.y - fromStage.y;
+                
+                // Check if this is primarily vertical or horizontal
+                if (Math.abs(deltaY) > Math.abs(deltaX)) {
+                    // Vertical connection (top/bottom flow to middle or vice versa)
+                    x1 = fromStage.x + fromStage.width / 2;
+                    y1 = fromStage.y + (deltaY > 0 ? fromStage.height : 0);
+                    x2 = toStage.x + toStage.width / 2;
+                    y2 = toStage.y + (deltaY > 0 ? 0 : toStage.height);
+                    
+                    // For vertical, use horizontal midpoint for curve
+                    const midY = (y1 + y2) / 2;
+                    return `M ${x1} ${y1} C ${x1} ${midY}, ${x2} ${midY}, ${x2} ${y2}`;
+                } else {
+                    // Horizontal connection
+                    x1 = fromStage.x + (deltaX > 0 ? fromStage.width : 0);
+                    y1 = fromStage.y + fromStage.height / 2;
+                    x2 = toStage.x + (deltaX > 0 ? 0 : toStage.width);
+                    y2 = toStage.y + toStage.height / 2;
+                    
+                    // For horizontal, use vertical midpoint for curve
+                    const midX = (x1 + x2) / 2;
+                    return `M ${x1} ${y1} C ${midX} ${y1}, ${midX} ${y2}, ${x2} ${y2}`;
+                }
+            };
+
+            return (
+                <div className="tech-pipeline-map-wrapper">
+                    <svg
+                        viewBox="0 0 1800 420"
+                        className="tech-pipeline-svg"
+                        preserveAspectRatio="xMidYMid meet"
+                    >
+                        {/* Connection lines */}
+                        <g className="connections">
+                            {connections.map((conn, index) => (
+                                <path
+                                    key={`${conn.from}-${conn.to}-${index}`}
+                                    d={getConnectionPath(conn.from, conn.to)}
+                                    stroke="#111111"
+                                    strokeWidth="2"
+                                    fill="none"
+                                    strokeDasharray={conn.dashed ? "5,5" : "none"}
+                                    markerEnd="url(#arrowhead)"
+                                />
+                            ))}
+                        </g>
+
+                        {/* Arrow marker definition */}
+                        <defs>
+                            <marker
+                                id="arrowhead"
+                                markerWidth="10"
+                                markerHeight="10"
+                                refX="9"
+                                refY="3"
+                                orient="auto"
+                            >
+                                <polygon
+                                    points="0 0, 10 3, 0 6"
+                                    fill="#111111"
+                                />
+                            </marker>
+                        </defs>
+
+                        {/* Pipeline stages */}
+                        {stages.map((stage) => (
+                            <g
+                                key={stage.id}
+                                className="pipeline-stage"
+                            >
+                                {/* Stage rectangle */}
+                                <rect
+                                    x={stage.x}
+                                    y={stage.y}
+                                    width={stage.width}
+                                    height={stage.height}
+                                    fill="transparent"
+                                    stroke={stage.color}
+                                    strokeWidth="2"
+                                    rx="4"
+                                    className="stage-rect"
+                                />
+                                
+                                {/* Stage label - supports multi-line with \n */}
+                                {stage.label.split('\n').map((line, i, lines) => (
+                                    <text
+                                        key={i}
+                                        x={stage.x + stage.width / 2}
+                                        y={stage.y + stage.height / 2 - (lines.length - 1) * 7 + i * 14}
+                                        textAnchor="middle"
+                                        dominantBaseline="middle"
+                                        fill={stage.color}
+                                        className="stage-label"
+                                        style={{
+                                            fontFamily: 'var(--font-primary)',
+                                            fontSize: '11px',
+                                            fontWeight: '300',
+                                            pointerEvents: 'none',
+                                            userSelect: 'none'
+                                        }}
+                                    >
+                                        {line}
+                                    </text>
+                                ))}
+                            </g>
+                        ))}
+                    </svg>
+
+                </div>
+            );
+        };
+
+        // Store root reference to prevent multiple root creation
+        let pipelineMapRoot = null;
+        let isInitialized = false;
+
+        // Initialize the component when DOM is ready
+        function initializePipelineMap() {
+            // Prevent multiple initializations
+            if (isInitialized) {
+                return;
+            }
+
+            const rootElement = document.getElementById('tech-pipeline-map-root');
+            if (rootElement && window.React && window.ReactDOM) {
+                // Check if root already exists
+                if (!pipelineMapRoot) {
+                    console.log('Initializing Tech Pipeline Map component...');
+                    pipelineMapRoot = ReactDOM.createRoot(rootElement);
+                }
+                pipelineMapRoot.render(<TechPipelineMap />);
+                console.log('Tech Pipeline Map component rendered successfully');
+                isInitialized = true;
+            } else if (!rootElement) {
+                console.error('Pipeline map root element not found');
+            } else if (!window.React || !window.ReactDOM) {
+                console.log('Waiting for React to load...');
+                // Retry if React isn't loaded yet
+                setTimeout(initializePipelineMap, 100);
+            }
+        }
+        
+        // Try multiple ways to ensure it loads
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', initializePipelineMap);
+        } else {
+            // DOM is already loaded
+            initializePipelineMap();
+        }
+        
+        // Also try on window load as backup
+        window.addEventListener('load', initializePipelineMap);
+    </script>
+    
+    <script src="script.js"></script>
+</body>
+</html>
